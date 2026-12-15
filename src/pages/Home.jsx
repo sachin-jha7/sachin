@@ -25,11 +25,15 @@ export default function Home() {
 
             <div className="navigation-bar">
                 {/* <div className="nav-btn"><FontAwesomeIcon icon={faHome} /></div> */}
-                <a className="nav-btn" href="#hero"><FontAwesomeIcon icon={faHome} /></a>
-                <a href="#projects" className="nav-btn"><FontAwesomeIcon icon={faTerminal} /></a>
-                <a href="#skills" className="nav-btn"><FontAwesomeIcon icon={faPuzzlePiece} /></a>
+                <a className="nav-btn" href="#hero"><FontAwesomeIcon icon={faHome} /><span>home</span></a>
+                
+                <a href="#projects" className="nav-btn"><FontAwesomeIcon icon={faTerminal} /><span>projects</span></a>
+                
+                <a href="#skills" className="nav-btn"><FontAwesomeIcon icon={faPuzzlePiece} /><span>skills</span></a>
+                
                 {/* <div className="nav-btn"><FontAwesomeIcon icon={faUser} /></div> */}
-                <a href="#contact" className="nav-btn"><FontAwesomeIcon icon={faEnvelope} /></a>
+                <a href="#contact" className="nav-btn"><FontAwesomeIcon icon={faEnvelope} /><span>contact</span></a>
+                
             </div>
 
         {/* </div> */}
