@@ -46,7 +46,8 @@ header {
   left: 50%;
   transform: translateX(-50%);
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
-  background-color: #222121;
+  /* background-color: #222121; */
+  background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(10px);
   display: flex;
   justify-content: space-between;
@@ -55,7 +56,16 @@ header {
   border-radius: 8px;
 }
 
+.navigation-bar span {
+  position: absolute;
+  font-size: 12px;
+  top: 100%;
+  opacity: 0;
+  transition: 0.3s;
+}
+
 .navigation-bar .nav-btn {
+  position: relative;
   padding: 3px;
   background-color: #201f1f;
   font-size: 25px;
@@ -64,9 +74,17 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: 0.2s;
 }
 
+.navigation-bar .nav-btn:hover span{
+  opacity: 1;
+}
 
+.navigation-bar .nav-btn:hover {
+  box-shadow: 0 0 15px rgba(8, 42, 56, 0.5),
+              0 0 30px rgba(56, 189, 248, 0.2);
+}
 
 
 
