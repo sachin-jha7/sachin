@@ -4,7 +4,7 @@ export default function About() {
             <div className="section-content">
                 <p className="heading">About Me</p>
                 <p className="sub-heading">Developer | Student.</p>
-                <p className="edu-info">I'm currently doing bachelors in Computer Application at LNMU.</p>
+                <p className="edu-info">I’m currently doing a Bachelor’s in Computer Applications at LNMU.</p>
                 <p className="work-info">
                     Passionate about building amazing web experiences. 
                     I create user-friendly and responsive websites using the Latest technologies. 
