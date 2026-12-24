@@ -10,7 +10,7 @@ const data = [
     {
         name: "FlipTune",
         videoUrl: "https://res.cloudinary.com/deyxycgxp/video/upload/v1787472504/yt-based-playlist-organizer_bynuwr.mp4",
-        about: "YT-based Playlist Orgnizer.",
+        about: "YT-based Playlist Organizer.",
         techStack: ["Express JS", "MongoDb", "EJS", "Node JS", "Yt-search-api", "JWT-auth", "bcryptjs"],
         siteLink: "https://music-player-ikj8.onrender.com",
         repoLink: "https://github.com/sachin-jha7/music-player.git",
